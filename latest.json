@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "1.5",
- "notes": "New camera cards, More page, Playback, Wake up, live preview and small window. Also fixes a freeze on the camera phone. Update both phones.",
- "apk": "Sayed-Cam-build12.apk",
- "size": 11839391,
- "sha256": "322f110e9a318d73eb564d113c78ce123f54bf61a1f79b0d582fc34faf6e3745"
+ "code": 13,
+ "name": "1.6",
+ "notes": "Smaller, cleaner app icon.",
+ "apk": "Sayed-Cam-build13.apk",
+ "size": 11840191,
+ "sha256": "c564ba070476a4498884653f894091b4c314fbfcaf3045cbccecc13aae567f8d"
 }
