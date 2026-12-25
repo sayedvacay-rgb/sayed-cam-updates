@@ -1,8 +1,8 @@
 {
- "code": 5,
- "name": "1.2",
- "notes": "Updates now install from inside the app.",
- "apk": "Sayed-Cam-build5.apk",
- "size": 20632131,
- "sha256": "68e127460fa4db6a414e3d8c276c9f8e0758a4a5845acdefe246496f940baa74"
+ "code": 7,
+ "name": "1.3",
+ "notes": "Easier updates and a smaller download.",
+ "apk": "Sayed-Cam-build7.apk",
+ "size": 11796239,
+ "sha256": "896c0568ed35793811da9c94a22f5c73346ce93623b4704b7545c8a811aca249"
 }
