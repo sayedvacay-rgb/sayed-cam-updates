@@ -1,8 +1,8 @@
 {
- "code": 9,
- "name": "1.4",
- "notes": "Stronger security. Update both phones, then tap Allow once on the camera phone.",
- "apk": "Sayed-Cam-build9.apk",
- "size": 11807583,
- "sha256": "b380a540b066564742f0bb411f45ac73b9cc81d034fc7e1891e63be9fd19f958"
+ "code": 12,
+ "name": "1.5",
+ "notes": "New camera cards, More page, Playback, Wake up, live preview and small window. Also fixes a freeze on the camera phone. Update both phones.",
+ "apk": "Sayed-Cam-build12.apk",
+ "size": 11839391,
+ "sha256": "322f110e9a318d73eb564d113c78ce123f54bf61a1f79b0d582fc34faf6e3745"
 }
