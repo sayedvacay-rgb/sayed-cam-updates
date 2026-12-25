@@ -1,8 +1,8 @@
 {
- "code": 7,
- "name": "1.3",
- "notes": "Easier updates and a smaller download.",
- "apk": "Sayed-Cam-build7.apk",
- "size": 11796239,
- "sha256": "896c0568ed35793811da9c94a22f5c73346ce93623b4704b7545c8a811aca249"
+ "code": 9,
+ "name": "1.4",
+ "notes": "Stronger security. Update both phones, then tap Allow once on the camera phone.",
+ "apk": "Sayed-Cam-build9.apk",
+ "size": 11807583,
+ "sha256": "b380a540b066564742f0bb411f45ac73b9cc81d034fc7e1891e63be9fd19f958"
 }
