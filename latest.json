@@ -1,8 +1,8 @@
 {
- "code": 13,
- "name": "1.6",
- "notes": "Smaller, cleaner app icon.",
- "apk": "Sayed-Cam-build13.apk",
- "size": 11840191,
- "sha256": "c564ba070476a4498884653f894091b4c314fbfcaf3045cbccecc13aae567f8d"
+ "code": 17,
+ "name": "1.7",
+ "notes": "New playback: drag the timeline to any moment. Low light mode. Siren. Full HD 1080p recording.",
+ "apk": "Sayed-Cam-build17.apk",
+ "size": 11870543,
+ "sha256": "d589b40ffef4fa25e59ae824de8f7224488eccab0ef689ca3f7cbedc6021af7f"
 }
